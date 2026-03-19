@@ -2,7 +2,7 @@
   "forms": {
     "login": {
       "title": "Sign in",
-      "subtitle": "Access your MarsAI space",
+      "subtitle": "Access your FFiiA space",
       "email": "Email",
       "password": "Password",
       "placeholders": {

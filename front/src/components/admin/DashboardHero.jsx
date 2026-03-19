@@ -57,7 +57,7 @@ export default function DashboardHero() {
             Vue d'ensemble
           </h1>
           <p className="text-[10px] text-white/40 uppercase tracking-wider">
-            Festival MarsAI
+            FFiiA
           </p>
         </div>
       </div>

@@ -2,7 +2,7 @@
   "forms": {
     "login": {
       "title": "Connexion",
-      "subtitle": "Accédez à votre espace MarsAI",
+      "subtitle": "Accédez à votre espace FFiiA",
       "email": "Email",
       "password": "Mot de passe",
       "placeholders": {
