@@ -1,0 +1,615 @@
+{
+  "forms": {
+    "login": {
+      "title": "Accedi",
+      "subtitle": "Accedi al tuo spazio FFiiA",
+      "email": "Email",
+      "password": "Password",
+      "placeholders": {
+        "email": "La tua email",
+        "password": "La tua password"
+      },
+      "buttons": {
+        "submit": "Accedi",
+        "submitting": "Accesso in corso...",
+        "submitFilm": "Invia il film"
+      },
+      "links": {
+        "noAccount": "Non hai ancora un account?",
+        "register": "Registrati"
+      },
+      "errors": {
+        "invalidCredentials": "Email o password non validi.",
+        "missingUserData": "Risposta di accesso non valida: dati utente mancanti.",
+        "loginFailed": "Errore di accesso. Per favore riprova."
+      }
+    },
+    "register": {
+      "title": "Crea il mio profilo di Produttore",
+      "subtitle1": "Completa il tuo profilo da produttore. Potrai quindi inviare il tuo film dal tuo spazio produttore.",
+      "pageTitle": "Invia un film",
+      "subtitle": "Trasmetti gli elementi tecnici, l'uso dell'IA e la composizione del tuo team. Tutti i campi contrassegnati con un asterisco (*) sono obbligatori.",
+      "sections": {
+        "filmIdentity": "Identità del film",
+        "aiUsage": "Dichiarazione di utilizzo dell'IA",
+        "profile": "Il mio profilo",
+        "collaborators": "Collaboratori",
+        "certificate": "Certificato di proprietà"
+      },
+      "labels": {
+        "filmTitleOriginal": "Titolo originale",
+        "durationSeconds": "Durata esatta (in secondi)",
+        "filmLanguage": "Lingua del film / lingua principale",
+        "releaseYear": "Anno di uscita",
+        "nationality": "Nazionalità",
+        "translation": "Traduzione del titolo",
+        "youtubeLink": "Link YouTube (pubblico / non elencato)",
+        "synopsisOriginal": "Sinossi nella lingua originale (max. 300 caratteri)",
+        "synopsisEnglish": "Sinossi in inglese (max. 300 caratteri)",
+        "filmFile": "File del film",
+        "thumbnail1": "Miniatura 1 (16:9)",
+        "thumbnail2": "Miniatura 2 (16:9)",
+        "thumbnail3": "Miniatura 3 (16:9)",
+        "subtitlesSrt": "File dei sottotitoli (.srt)",
+        "aiClassification": "Classificazione dell'opera",
+        "aiStack": "Stack tecnologico",
+        "aiMethodology": "Metodologia creativa",
+        "lastName": "Cognome",
+        "firstName": "Nome",
+        "email": "Indirizzo email",
+        "phone": "Telefono",
+        "mobile": "Telefono mobile",
+        "birthDate": "Data di nascita",
+        "street": "Strada",
+        "postalCode": "Codice postale",
+        "city": "Città",
+        "country": "Paese",
+        "biography": "La mia biografia",
+        "job": "Professione",
+        "portfolio": "I miei link",
+        "youtube": "YouTube",
+        "instagram": "Instagram",
+        "linkedin": "LinkedIn",
+        "facebook": "Facebook",
+        "tiktok": "TikTok",
+        "knownByMarsAi": "Conosciuto da FFiiA",
+        "password": "Password",
+        "socialLink": "Link ai social media o sito web",
+        "collaborators": {
+          "firstName": "Nome",
+          "lastName": "Cognome",
+          "email": "Email",
+          "job": "Ruolo"
+        },
+        "termsAccepted": "Dichiaro di essere il legittimo proprietario di questo film e di possedere tutti i diritti necessari per inviarlo a questo festival, in conformità ai termini di utilizzo e al regolamento interno."
+      },
+      "placeholders": {
+        "filmTitleOriginal": "TITOLO ORIGINALE",
+        "durationSeconds": "ES: 60",
+        "filmLanguage": "LINGUA",
+        "releaseYear": "2026",
+        "nationality": "NAZIONALITÀ",
+        "translation": "TRADUZIONE",
+        "youtubeLink": "HTTPS://WWW.YOUTUBE.COM/WATCH?V=...",
+        "synopsisOriginal": "RIASSUMI L'INTENZIONE DEL TUO FILM E LA STORIA IN POCHE RIGHE...",
+        "synopsisEnglish": "RIASSUMI L'INTENZIONE DEL TUO FILM E LA STORIA IN POCHE RIGHE...",
+        "lastName": "COGNOME",
+        "firstName": "NOME",
+        "email": "EMAIL@ESEMPIO.COM",
+        "phone": "+39 6 1234 5678",
+        "birthDate": "",
+        "street": "VIA",
+        "postalCode": "CODICE POSTALE",
+        "city": "CITTÀ",
+        "country": "PAESE",
+        "biography": "ARTISTA CANADESE CON BASE A MARSIGLIA - ESPLORO I CONFINI TRA L'ARTE CINEMATOGRAFICA TRADIZIONALE E GLI ALGORITMI GENERATIVI...",
+        "portfolio": "HTTPS://SITOWEB.COM",
+        "youtube": "@USERNAME_YT",
+        "instagram": "@USERNAME_IG",
+        "linkedin": "@USERNAME_LINKEDIN",
+        "facebook": "@USERNAME_FB",
+        "tiktok": "@USERNAME_TK",
+        "aiStack": "ELENCA GLI STRUMENTI UTILIZZATI (ES: MIDJOURNEY PER GLI ELEMENTI VISIVI, ELEVENLABS PER LE VOCI, RUNWAY PER L'ANIMAZIONE...)",
+        "aiMethodology": "DESCRIVI L'INTERAZIONE TRA L'UMANO E LA MACCHINA IN QUESTO PROCESSO..."
+      },
+      "hints": {
+        "durationMax": "Durata massima: 2 minuti (120 secondi).",
+        "charCount": "{{count}}/300",
+        "dropFile": "Rilascia il file qui o fai clic per selezionare",
+        "dropImage": "Rilascia l'immagine o fai clic per selezionare",
+        "dropSrt": "Rilascia il file .srt o fai clic per selezionare"
+      },
+      "aiClassificationOptions": {
+        "integrale": "Generazione integrale (100% IA)",
+        "hybride": "Produzione ibrida (Video reale + contributi IA)"
+      },
+      "jobOptions": {
+        "ACTOR": "Attore",
+        "DIRECTOR": "Regista",
+        "PRODUCER": "Produttore",
+        "WRITER": "Sceneggiatore",
+        "OTHER": "Altro"
+      },
+      "knownByOptions": {
+        "YES": "Sì",
+        "NO": "No"
+      },
+      "buttons": {
+        "submit": "Invia la mia candidatura",
+        "submitting": "Invio in corso...",
+        "addCollaborator": "Aggiungi un collaboratore",
+        "remove": "Rimuovi",
+        "chooseFile": "Scegli un file"
+      }
+    }
+  },
+  "producer": {
+    "profile": {
+      "title": "Il mio Profilo",
+      "editMode": "Modalità di Modifica",
+      "viewMode": "Modalità di Lettura",
+      "successUpdate": "Profilo aggiornato con successo",
+      "errorUpdate": "Errore durante l'aggiornamento del profilo"
+    },
+    "filmSubmission": {
+      "placeholders": {
+        "filmTitleOriginal": "Titolo originale",
+        "durationSeconds": "Durata in secondi",
+        "filmLanguage": "Lingua",
+        "releaseYear": "Anno",
+        "synopsisOriginal": "Riassunto del film...",
+        "success": "Film inviato con successo",
+        "error": "Errore durante l'invio del film",
+        "collaboratorUpdateError": "Errore durante l'aggiornamento dei collaboratori"
+      },
+      "title": "Invia un film",
+      "myFilms": "I miei film",
+      "sections": {
+        "filmIdentity": "Identità del film",
+        "aiUsage": "Dichiarazione IA",
+        "collaborators": "Collaboratori"
+      },
+      "labels": {
+        "filmTitleOriginal": "Titolo originale",
+        "durationSeconds": "Durata (secondi)",
+        "filmLanguage": "Lingua del film",
+        "releaseYear": "Anno di uscita",
+        "nationality": "Nazionalità",
+        "translation": "Traduzione del titolo",
+        "youtubeLink": "Link YouTube",
+        "synopsisOriginal": "Sinossi (lingua originale)",
+        "synopsisEnglish": "Sinossi (inglese)",
+        "aiClassification": "Classificazione dell'opera",
+        "aiStack": "Stack tecnologico",
+        "aiMethodology": "Metodologia creativa",
+        "knownByMarsAi": "Conosciuto da FFiiA",
+        "filmFile": "File del film",
+        "thumbnail1": "Miniatura 1",
+        "thumbnail2": "Miniatura 2",
+        "thumbnail3": "Miniatura 3",
+        "subtitlesSrt": "Sottotitoli",
+        "category": "Categoria"
+      },
+      "buttons": {
+        "submit": "Invia il film",
+        "submitting": "Invio in corso...",
+        "save": "Salva",
+        "edit": "Modifica",
+        "cancel": "Annulla",
+        "addCollaborator": "Aggiungi collaboratore",
+        "remove": "Rimuovi",
+        "chooseFile": "Scegli file"
+      }
+    }
+  },
+  "producerHome": {
+    "alertStep1": "Per favore, completa tutti i campi obbligatori nel Passaggio 1 prima di continuare."
+  },
+  "validation": {
+    "firstName": {
+      "required": "Il nome è obbligatorio"
+    },
+    "lastName": {
+      "required": "Il cognome è obbligatorio"
+    },
+    "email": {
+      "required": "L'email è obbligatoria",
+      "invalid": "Formato email non valido"
+    },
+    "password": {
+      "required": "La password è obbligatoria",
+      "minLength": "Almeno 6 caratteri"
+    },
+    "filmTitleOriginal": {
+      "required": "Il titolo del film è obbligatorio"
+    },
+    "filmFile": {
+      "required": "Il file del film è obbligatorio"
+    },
+    "durationSeconds": {
+      "required": "La durata è obbligatoria",
+      "integer": "La durata deve essere un numero intero",
+      "min": "La durata deve essere almeno 1",
+      "max": "La durata massima è di 120 secondi"
+    },
+    "synopsisOriginal": {
+      "required": "La sinossi nella lingua originale è obbligatoria"
+    },
+    "synopsisEnglish": {
+      "required": "La sinossi in inglese è obbligatoria"
+    },
+    "aiClassification": {
+      "required": "La classificazione dell'opera è obbligatoria"
+    },
+    "aiStack": {
+      "required": "Lo stack tecnologico è obbligatorio"
+    },
+    "aiMethodology": {
+      "required": "La metodologia creativa è obbligatoria"
+    },
+    "termsAccepted": {
+      "required": "Devi accettare i termini"
+    }
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "subtitle": "IL PROTOCOLLO TEMPORALE",
+        "year": "2026",
+        "title1": "IMMAGINA",
+        "title2": "FUTURI",
+        "title3": "DESIDERABILI",
+        "description1": "Il festival di cortometraggi di 60 secondi creati con l'IA.",
+        "description2": "Due giorni di immersione nel cuore di Marsiglia.",
+        "button": "invia il tuo film ➝",
+        "buttonLogged": "invia un nuovo film ➝"
+      },
+      "reassure": {
+        "card1": { "title": "1 MINUTO", "description": "Formato ultra-breve per il massimo impatto" },
+        "card2": { "title": "GRATUITÀ", "description": "Conferenze e workshop accessibili." },
+        "card3": { "title": "PER TUTTI", "description": "Professionisti, studenti e curiosi." },
+        "card4": { "title": "COMPETENZA", "description": "Leader mondiali dell'IA generativa." }
+      },
+      "goals": {
+        "title": "Obiettivi del",
+        "titleAccent": "festival",
+        "card1": { "title": "L'UMANO AL CENTRO", "description": "Mettere l'umano al centro della creazione per non perdere l'emozione." },
+        "card2": { "title": "SFIDA CREATIVA", "description": "Sfidare la creatività con il formato ultra-breve di 60 secondi." },
+        "card3": { "title": "FUTURI DESIDERABILI", "description": "Esplorare i futuri desiderabili attraverso le tecnologie emergenti." }
+      },
+      "protocole": {
+        "immersion": "Immersione Totale",
+        "title": "IL",
+        "titleAccent": "PROTOCOLLO",
+        "titleEnd": "TEMPORALE",
+        "card1": { "title": "2 MESI", "description": "DI PREPARAZIONE" },
+        "card2": { "title": "50 FILM", "description": "IN SELEZIONE" },
+        "card3": { "title": "WEB 3.0", "description": "ESPERIENZA" },
+        "card4": { "title": "GIORNO 4", "description": "MARSIGLIA" },
+        "button": "Unisciti all'avventura ➝"
+      },
+      "program": {
+        "title": "DUE GIORNI DI",
+        "titleAccent": "CONFERENZE gratuite",
+        "agendaLabel": "agenda",
+        "debateItem": "Dibattiti impegnati su etica e futuro",
+        "confrontationItem": "Confronti di idee tra artisti e tech",
+        "interrogationItem": "Domande stimolanti sulla creazione",
+        "projectionsTitle": "proiezioni",
+        "projectionsDescription": "Proiezione su grande schermo alla presenza dei cineasti e del team del festival.",
+        "workshopsTitle": "workshop",
+        "workshopsDescription": "Sessioni pratiche per scoprire gli strumenti di creazione IA e sperimentare dal vivo con artisti e tecnici.",
+        "awardsTitle": "PREMI",
+        "awardsDescription": "Cerimonia di premiazione con una giuria di esperti e un pubblico appassionato.",
+        "fullAgendaButton": "agenda completa ➝"
+      },
+      "party": {
+        "closingNight": "Sera di chiusura",
+        "title": "FFIIIA",
+        "titleAccent": "night",
+        "description": "Festa Elettro che mescola IA e futuri desiderabili. Un'esperienza immersiva sonora e visiva.",
+        "date": "13 GIUGNO 2026",
+        "timeLocation": "A PARTIRE DALLE 19:00 • MARSIGLIA",
+        "bookButton": "prenota ➝"
+      },
+      "promoters": {
+        "partnersTitle": "organizzato in partnership"
+      },
+      "localisation": {
+        "howToGetThere": "come arrivarci?",
+        "city": "Marsiglia, Hub Creativo",
+        "address": "12 Rue d'Uzes, 13002 Marsiglia",
+        "transport": "Accesso Tram T2/T3 Fermata Arenc Le Silo",
+        "room1Title": "Salle des Sucres",
+        "room1Description": "Futuro santuario per conferenze e cerimonia di premiazione di FFiiA. Uno spazio maestoso che unisce patrimonio e tecnologia.",
+        "room2Title": "Salle PLAZA",
+        "room2Description": "L'epicentro del festival: accoglienza, attività, workshop e ristorazione. Il punto d'incontro di tutti i partecipanti."
+      },
+      "statistics": {
+        "title": "CIFRE",
+        "titleAccent": "PREVISTE",
+        "description": "Scala globale, impatto locale.",
+        "card1Title": "+120",
+        "card1Description": "Paesi rappresentati",
+        "card2Title": "+600",
+        "card2Description": "Film inviati"
+      },
+      "sponsors": {
+        "ourSupport": "I nostri Supporter",
+        "theySupportFuture": "SOSTENGONO",
+        "theySupportFutureAccent": "il futuro"
+      }
+    },
+    "programPublic": {
+      "title": "Programma del festival",
+      "platform": {
+        "title": "La piattaforma",
+        "description": "L'epicentro della rivoluzione creativa marsigliese. 4000m² dedicati all'immagine e al futuro."
+      },
+      "conferencesTitle": "Programma delle conferenze e dei workshop",
+      "day1": {
+        "date": "12 giugno 2026",
+        "city": "Marsiglia",
+        "opening": { "category": "APERTURA DEL FESTIVAL", "title": "Presentazione del Festival, dei partner e delle selezioni" },
+        "workshop": { "category": "WORKSHOP", "title": "Strumenti IA recenti dedicati alla post-produzione" },
+        "break": { "category": "Pausa" },
+        "roundtable": { "category": "TAVOLA ROTONDA", "title": "Dibattito sull'impatto attuale dell'IA generativa sulle industrie creative" },
+        "screening": { "category": "PROIEZIONE FUORI CONCORSO", "title": "Proiezione di cortometraggi creati con l'aiuto dell'IA generativa" },
+        "carteBlanche": { "category": "CARTA BIANCA", "title": "Cineasta che utilizza l'IA" }
+      },
+      "day2": {
+        "date": "13 giugno 2026",
+        "city": "Marsiglia",
+        "roundtable": { "category": "TAVOLA ROTONDA", "title": "Creator che usano l'IA nei loro processi di scrittura e regia" },
+        "fireside": { "category": "FIRESIDE CHAT", "title": "Con i membri della Giuria" },
+        "break": { "category": "Pausa" },
+        "selected": { "category": "PRESENTAZIONE DEI PROGETTI SELEZIONATI", "title": "Proiezione di cortometraggi creati con l'aiuto dell'IA generativa" },
+        "keynote": { "category": "KEYNOTE", "title": "Aziende che sviluppano nuovi strumenti IA" },
+        "awards": { "category": "CERIMONIA DI PREMIAZIONE", "title": "Cerimonia di chiusura e premiazione" },
+        "closing": { "category": "SERA DI CHIUSURA", "title": "DJ set, buffet e networking" }
+      }
+    },
+    "juryPublic": {
+      "presidentTitle": "Presidente",
+      "presidentRole": "Regista e sceneggiatore",
+      "presidentBio": "Pierre Schoeller è un'alunno della Scuola Louis Lumière. Dopo anni di lavoro come sceneggiatore, ha realizzato il suo primo film di finzione per Arte Zero Difetti. Poi il suo primo lungometraggio Versailles...",
+      "membersTitle1": "Membri della",
+      "membersTitle2": "Giuria",
+      "membersSubtitle": "Esperti di IA, cineasti e visionari riuniti per deliberare sulla selezione ufficiale.",
+      "members": {
+        "tina": { "name": "TINA BAZ LE GAL", "role": "Montatrice" },
+        "jerome": { "name": "JEROME GENEVRAY", "role": "Regista e sceneggiatore" },
+        "eve": { "name": "EVE MACHUEL", "role": "Produttrice" },
+        "anne": { "name": "ANNE SOPHIE NOVEL", "role": "Giornalista, autrice e regista" },
+        "vipulan": { "name": "VIPULAN PUVANESSWARAN", "role": "Attivista ambientale" },
+        "barbara": { "name": "BARBARA SCHULZ", "role": "Attrice" }
+      },
+      "charter": {
+        "title1": "La carta",
+        "title2": "Di valutazione"
+      },
+      "criteria": {
+        "ai": {
+          "title": "Originalità I.A",
+          "description": "La pertinenza e l'audacia nell'uso degli strumenti generativi."
+        },
+        "aesthetic": {
+          "title": "Estetica visiva",
+          "description": "La coerenza e la bellezza del rendering complessivo."
+        },
+        "story": {
+          "title": "Qualità narrativa",
+          "description": "La forza della storia raccontata in soli 60 secondi."
+        },
+        "emotion": {
+          "title": "Emozione e impatto",
+          "description": "La capacità del film di toccare lo spettatore."
+        }
+      }
+    },
+    "sponsors": {
+      "title": "PARTNER",
+      "categories": {
+        "officiels": "UFFICIALI",
+        "medias": "Media",
+        "techniques": "Tecnici",
+        "divers": "Vari"
+      }
+    },
+    "infos": {
+      "title": "INFO",
+      "subtitle": "PRATICHE",
+      "access": "Accesso",
+      "publicTransport": {
+        "title": "Trasporti pubblici",
+        "line1": "Accesso Tram T2/T3 Fermata Arenc Le Silo",
+        "line2": "Metro M2 fermata René Cassin Sud",
+        "line3": "Bus 29 Fermata Lycée Le Chatelier"
+      },
+      "car": {
+        "title": "In auto",
+        "line1": "Autostrada A55 - Uscita 2.",
+        "line2": "Parcheggio Indigo Quai du Lazaret a 200m."
+      },
+      "address": {
+        "title": "Indirizzo",
+        "line1": "155 rue Peyssonnel, 13002 Marsiglia",
+        "line2": "Ex Docks des Suds"
+      }
+    }
+  },
+  "footer": {
+    "description": "La piattaforma globale della narrazione generativa, radicata nella luce di Marsiglia.",
+    "navigation": {
+      "title": "NAVIGAZIONE",
+      "jury": "Giuria",
+      "program": "Programma",
+      "ticketing": "Biglietteria"
+    },
+    "legal": {
+      "title": "LEGALE",
+      "partners": "Partner",
+      "faq": "FAQ",
+      "contact": "Contatti"
+    },
+    "bottom": {
+      "copyright": "© 2026 FFIIIA PROTOCOL • MARSIGLIA HUB",
+      "design": "DESIGN SYSTEM CYBER-PREMIUM",
+      "legal": "LEGALE"
+    }
+  },
+  "jury": {
+    "home": {
+      "title": "Spazio Giuria",
+      "welcome": "Benvenuto {{firstName}} {{lastName}}",
+      "sections": {
+        "awaitingVote": "1. Film assegnati in attesa di voto",
+        "awaitingApproval": "2. Film già votati in attesa di approvazione per la seconda fase",
+        "approvedSecondVote": "3. Film approvati in attesa del secondo voto e dei premi"
+      },
+      "noMovies": {
+        "awaitingVote": "Nessun film in attesa di voto al momento.",
+        "awaitingApproval": "Nessun film in attesa di approvazione al momento.",
+        "approved": "Nessun film approvato al momento."
+      },
+      "movie": {
+        "duration": "Durata",
+        "language": "Lingua",
+        "nationality": "Nazionalità",
+        "status": "Stato",
+        "noThumbnail": "Nessuna miniatura",
+        "alreadyVoted": "Già votato",
+        "modified": "Modificato {{count}}×",
+        "approved": "Approvato"
+      },
+      "errors": {
+        "notAuthenticated": "Non autenticato",
+        "userLoad": "Errore durante il caricamento dei dati utente",
+        "moviesLoad": "Errore durante il caricamento dei film assegnati",
+        "votesLoad": "Errore durante il caricamento dei voti",
+        "userNotFound": "Utente non trovato"
+      },
+      "loading": "Caricamento...",
+      "noPoster": "Nessuna miniatura",
+      "details": {
+        "duration": "Durata:",
+        "language": "Lingua:",
+        "nationality": "Nazionalità:",
+        "status": "Stato:"
+      },
+      "links": {
+        "openVideo": "Apri il video",
+        "downloadSubtitles": "Scarica i sottotitoli",
+        "youtube": "Visualizza su YouTube"
+      },
+      "previousVote": {
+        "title": "Voto precedente:",
+        "note": "Voto: {{note}}",
+        "comment": "Commento: {{comment}}"
+      },
+      "badges": {
+        "alreadyVoted": "Già votato",
+        "modified": "Modificato {{count}}×",
+        "approved": "Approvato",
+        "secondVote": "Secondo voto",
+        "secondVoteOpen": "✓ Secondo voto aperto"
+      },
+      "vote": {
+        "title": "Il tuo voto",
+        "infoTitle": "Informazioni di voto",
+        "mustWatch": "Devi guardare il film per intero prima di votare.",
+        "confirmWatch": "Confermo di aver guardato il film per intero.",
+        "decision": "Decisione",
+        "comment": "Commento",
+        "submit": "Salva il voto",
+        "sending": "Invio...",
+        "saved": "Voto salvato.",
+        "error": "Errore durante il salvataggio del voto.",
+        "rules": {
+          "watch": "Guarda il film per intero prima di votare.",
+          "comment": "Il commento è obbligatorio.",
+          "modify": "Puoi modificare il tuo voto.",
+          "influence": "Il tuo voto influenza la media del film.",
+          "archive": "Puoi archiviare il film dopo il voto."
+        },
+        "options": {
+          "approved": "Approvato / Mi piace / Buono 👍",
+          "discuss": "Da discutere con l'admin",
+          "rejected": "Rifiutato / Non mi piace 👎"
+        }
+      },
+      "folderDescriptions": {
+        "vote": "1^ / 2^ votazione",
+        "voted": "Voti registrati",
+        "candidate": "Promossi a candidato"
+      },
+      "modal": {
+        "secondVoteMode": "Modalità secondo voto",
+        "producer": "Produttore",
+        "name": "Nome",
+        "email": "Email",
+        "source": "Fonte",
+        "aiMethodology": "IA e Metodologia",
+        "classification": "Classificazione",
+        "methodology": "Metodologia",
+        "aiTool": "Strumento IA",
+        "synopsisFr": "Sinossi (FR)",
+        "synopsisEn": "Sinossi (EN)",
+        "filmInfos": "Info film",
+        "duration": "Durata",
+        "language": "Lingua",
+        "nationality": "Nazionalità",
+        "status": "Stato",
+        "fullscreenTrailer": "Trailer a schermo intero",
+        "media": "Media",
+        "noVideo": "Nessun video disponibile"
+      },
+      "history": {
+        "title": "Cronologia dei voti",
+        "vote": "Voto {{number}}",
+        "current": "Voto attuale"
+      },
+      "actions": {
+        "promoteCandidate": "Promuovi a candidato"
+      },
+      "messages": {
+        "secondVoteClosed": "Il secondo voto non è ancora aperto. Il tuo voto attuale è registrato.",
+        "voteSaved": "Voto salvato.",
+        "voteSavedSuccess": "Voto salvato con successo.",
+        "voteError": "Errore durante il salvataggio del voto.",
+        "promoted": "Film promosso a candidato.",
+        "promoteError": "Impossibile promuovere il film.",
+        "adminMessage": "Messaggio per l'admin (opzionale)"
+      }
+    },
+    "evaluation": {
+      "title": "Valutazione dei film",
+      "rate": "Valuta",
+      "rating": "Voto (1-10)",
+      "comment": "Commento",
+      "submit": "Invia il voto",
+      "submitting": "Invio...",
+      "success": "Voto inviato con successo!",
+      "feedbackPlaceholder": "Il tuo parere..."
+    }
+  },
+  "common": {
+    "required": "Questo campo è obbligatorio",
+    "optional": "Opzionale",
+    "noFileSelected": "Nessun file selezionato",
+    "alreadyLoggedIn": "Sei già loggato come {{email}}",
+    "goHome": "Torna a casa",
+    "error": "Errore",
+    "success": "Successo",
+    "loading": "Caricamento...",
+    "userNotFound": "Utente non trovato",
+    "next": "Avanti",
+    "back": "Indietro"
+  },
+  "messages": {
+    "registrationSuccess": "Registrazione riuscita! Accesso automatico in corso...",
+    "registrationSuccessButLoginFailed": "Registrazione riuscita, ma l'accesso automatico è fallito. Per favore accedi manualmente.",
+    "loginError": "Errore di accesso. Per favore riprova.",
+    "submissionError": "Errore durante l'invio. Per favore riprova."
+  }
+}
